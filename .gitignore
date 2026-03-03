@@ -8,47 +8,16 @@ if qot then
 end
 
 local Notifications = loadstring(game:HttpGet("https://raw.githubusercontent.com/tacolift/notification-library/main/library.lua"))()
-local MAINMENU_PLACEID = 72368345999613
-local MAIN_GAMEID = 6490954291
-local KAIZEN_GAMEID = 6048923315
-local JUJUTSUSHENANIGANS_GAMEID = 3508322461
 local BIZZARELINEAGE_GAMEID = 5130394318
-local DISCORD_INVITE = "https://discord.gg/uu57TArNU6"
 
-local MAIN_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/GhoulRe.lua"))
-local Webhook_Script = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/jjs/refs/heads/main/extrav4"))
-local MAIN_MENU_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/GameTeleport.lua"))
-local JUJUTSUSHENANIGANS_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/jjs/refs/heads/main/main.lua"))
-local UNIVERSAL_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/Universal.lua"))
-local KAIZEN_SCRIPT = loadstring(game:HttpGet("https://raw.githubusercontent.com/NeziaReal/GhoulreSkibidi/refs/heads/main/kaizen.lua"))
 local BIZZARELINEAGE_SCRIPT = loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/0cf3a50de1f3949dfe23ed9203db8f4ea58d7bd0fd96682ff3fe323f3543820b/download"))()"))
 
-if game.PlaceId == MAINMENU_PLACEID then
-    MAIN_MENU_SCRIPT() 
-    task.wait(3)
-    Webhook_Script()
-    Notifications.Create("Nameless ⭐", "Loaded Main Menu Script", 2, Color3.fromRGB(255,255,255))
-elseif game.GameId == MAIN_GAMEID then
-    MAIN_SCRIPT() 
-    task.wait(3)
-    Webhook_Script()
-    Notifications.Create("Nameless ⭐", "Loaded Ghoul Re Script", 2, Color3.fromRGB(255,255,255))
-elseif game.GameId == KAIZEN_GAMEID then
-    KAIZEN_SCRIPT()
-    task.wait(3)
-    Webhook_Script()
-    Notifications.Create("Nameless ⭐", "Loaded Kaizen Dupe.", 2, Color3.fromRGB(255,255,255))
-elseif game.GameId == JUJUTSUSHENANIGANS_GAMEID then
-    JUJUTSUSHENANIGANS_SCRIPT()
     Notifications.Create("Nameless ⭐", "Loaded Jujutsu Shenanigans Script", 2, Color3.fromRGB(255,255,255))
 elseif game.GameId == BIZZARELINEAGE_GAMEID then
     BIZZARELINEAGE_SCRIPT()
     task.wait(3)
     Webhook_Script()
     Notifications.Create("Nameless ⭐", "Loaded Bizzare Lineage Script", 2, Color3.fromRGB(255,255,255))
-else
-    pcall(function()
-        setclipboard(DISCORD_INVITE)
     end)
     Notifications.Create("Nameless ⭐", "Nameless does not support this game.", 2, Color3.fromRGB(255,255,255))
     Notifications.Create("Nameless ⭐", "Loaded Universal Script", 2, Color3.fromRGB(255,255,255))
